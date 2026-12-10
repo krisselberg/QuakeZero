@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use QuakeZero or its global eight-region benchmark, please cite the preprint below."
+type: software
+title: "QuakeZero: Fast Global Aftershock Forecasting via Amortized Bayesian ETAS"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+authors:
+  - family-names: Selberg
+    given-names: Kristoffer
+    email: kselberg@alumni.princeton.edu
+    orcid: "https://orcid.org/0009-0007-7995-7655"
+repository-code: "https://github.com/krisselberg/QuakeZero"
+keywords:
+  - earthquake forecasting
+  - aftershock forecasting
+  - ETAS
+  - amortized Bayesian inference
+  - short-term aftershock incompleteness
+  - CSEP
+preferred-citation:
+  type: article
+  title: "QuakeZero: Fast Global Aftershock Forecasting via Amortized Bayesian ETAS"
+  authors:
+    - family-names: Selberg
+      given-names: Kristoffer
+      orcid: "https://orcid.org/0009-0007-7995-7655"
+  year: 2026
+  journal: "EarthArXiv preprint"

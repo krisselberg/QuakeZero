@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{Per-region out-of-region $\Delta\text{LL}$ (nats/event) of 5-seed QuakeZero against fixed-$\beta$ Laplace EB, converged 11-parameter empirical-prior Laplace EB (\texttt{EB11\_emp}, POST-HOC), the marginalized global prior, and the POST-HOC branching-kernel Neural TPP across all eight held-out regions ($^{\dagger}$ denotes Fresh-3 regions untouched during initial architecture design). Bottom rows report pooled, Fresh-3-only pooled, equal-region mean, leave-largest-sequence-out (LSO), exact 8-region sign-flip $p_{\text{flip}}$, and exact binomial sign-test $p_{\text{sign}}$.}
+\label{tab:per_region}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Short Horizon: 6 h -- 72 h}} & \multicolumn{4}{c}{\textbf{Medium Horizon: 24 h -- 7 d}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+Held-Out Region & vs. EB (Fix-$\beta$) & vs. EB11 (Conv.) & vs. Glob. Marg. & vs. Branch. TPP & vs. EB (Fix-$\beta$) & vs. EB11 (Conv.) & vs. Glob. Marg. & vs. Branch. TPP \\
+\midrule
+Alaska & +0.1785 & +0.0358 & +0.1646 & +0.0461 & +0.1598 & +0.0818 & +0.1867 & +0.0722 \\
+Chile$^{\dagger}$ & +0.3307 & +0.0209 & +0.3283 & -0.0472 & +0.1756 & -0.0144 & +0.3209 & +0.0063 \\
+Italy & +0.2271 & +0.1513 & +0.0580 & -0.0138 & +0.0733 & -0.0031 & -0.0044 & -0.0704 \\
+Japan$^{\dagger}$ & +0.2480 & -0.0863 & +0.4921 & -0.0210 & -0.0132 & -0.0619 & +0.5345 & -0.0487 \\
+New Zealand & +0.0618 & +0.0590 & +0.0286 & -0.0157 & +0.0653 & +0.0402 & +0.0142 & +0.0031 \\
+Northern California & +0.0951 & +0.0601 & +0.0448 & -0.0470 & +0.1749 & +0.1085 & +0.1274 & -0.0270 \\
+Southern California & +0.0255 & +0.0009 & +0.0659 & +0.0334 & +0.0152 & +0.0040 & +0.0704 & +0.0343 \\
+Turkey / Aegean$^{\dagger}$ & +0.0783 & +0.0389 & +0.0767 & -0.0475 & +0.0599 & +0.0622 & +0.1068 & +0.0152 \\
+\midrule
+\textbf{Pooled (All 8, 249 seqs)} & \textbf{+0.0950} & \textbf{+0.0322} & \textbf{+0.0978} & \textbf{-0.0005} & \textbf{+0.0577} & \textbf{+0.0211} & \textbf{+0.1075} & \textbf{+0.0073} \\
+Fresh-3 Pooled (132 seqs) & +0.1634 & +0.0040 & +0.2245 & -0.0407 & +0.0591 & +0.0105 & +0.2756 & -0.0058 \\
+Equal-Region Mean (8 regs) & +0.1556 & +0.0351 & +0.1574 & -0.0141 & +0.0888 & +0.0271 & +0.1696 & -0.0019 \\
+Leave-Largest-Seq-Out & +0.1302 & +0.0604 & +0.0845 & -0.0041 & +0.0986 & +0.0676 & +0.1067 & +0.0069 \\
+Exact Region Sign-Flip $p_{\text{flip}}$ & 0.0039 & 0.0898 & 0.0039 & 0.8633 & 0.0078 & 0.1055 & 0.0078 & 0.5430 \\
+Exact Region Sign-Test $p_{\text{sign}}$ & 0.0039 & 0.0352 & 0.0039 & 0.9648 & 0.0352 & 0.3633 & 0.0352 & 0.3633 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,65 @@
+{
+  "protocol_id": "QuakeZero-5Seed-Global-Benchmark",
+  "title": "QuakeZero Evaluation Criteria: 5-Seed 8-Region Global Amortized Bayesian ETAS+STAI and Neural Spatio-Temporal Point-Process Benchmark",
+  "frozen_utc": "2026-12-08T08:05:00Z",
+  "predecessor": "Initial 3-seed 8-region validation (249 sequences, seeds [101, 202, 303])",
+  "immutable_rule": "Internally frozen prior to 5-seed expansion (seeds [404, 505]) and neural point-process benchmark evaluation. Retains all initial 3-seed thresholds verbatim with zero retroactive softening.",
+  "regions_expected": [
+    "Alaska_USGS",
+    "Chile_EMSC",
+    "Italy_INGV",
+    "Japan_USGS",
+    "NZ_GeoNet",
+    "NorCal",
+    "SoCal",
+    "Turkey_Aegean_EMSC"
+  ],
+  "horizons": {
+    "H1_6h_72h": [0.25, 3.0],
+    "H2_24h_7d": [1.0, 7.0]
+  },
+  "operational_curve_t_ctx_days": [
+    0.0416666667,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    3.0
+  ],
+  "training_seeds": [101, 202, 303, 404, 505],
+  "reused_verified_seeds": [101, 202, 303],
+  "expansion_seeds": [404, 505],
+  "mandatory_baselines_g1": [
+    "B0_STAI",
+    "B0_Marginalized",
+    "B1d_Laplace_STAI",
+    "B1_NoBetaUpdate"
+  ],
+  "neural_rival_arm": "NeuralTPP_RECAST",
+  "primary_candidate": "C1b_QuakeZero",
+  "negative_ablation_arm": "C2_QuakeZero_FaultEcho",
+  "null_arm": "N0_WrongSeq_C1b",
+  "csep_n_sims": 1000,
+  "csep_mode": "posterior_predictive_for_all_probabilistic_arms_and_autoregressive_for_neural_tpp",
+  "gates": {
+    "g0_max_lam_err": 0.0001,
+    "g0_max_sp_err": 0.0001,
+    "g0_zero_overlaps": true,
+    "g0_zero_clamp_hijacked_params": true,
+    "g0_clamp_hijack_frac_threshold": 0.10,
+    "g0_null_p_max": 0.005,
+    "g1_min_delta_nats": 0.05,
+    "g1_p_max": 0.01,
+    "g1_min_pos_regions": 7,
+    "g1_min_lso_nats": 0.04,
+    "g1_min_pos_regions_vs_b0_marg": 7,
+    "g2_zero_dropped_obs": true,
+    "g2_must_beat_b0_stai": true,
+    "g2_noninferior_margin_pp": 1.0,
+    "g2_noninferior_requires_ll_gain_nats": 0.08,
+    "g3_neural_rival_min_delta_nats": 0.05,
+    "g3_neural_rival_p_max": 0.01,
+    "g3_neural_rival_csep_zero_drop": true
+  },
+  "pass_condition": "Primary candidate C1b_QuakeZero (5-seed mean across [101, 202, 303, 404, 505]) MUST pass G0 AND G1 (against ALL FOUR mandatory baselines: B0_STAI, B0_Marginalized, B1d_Laplace_STAI, B1_NoBetaUpdate on BOTH H1_6h_72h and H2_24h_7d) AND G2 (1,000-sim Zero-Drop CSEP, 0 dropped obs, strictly beating B0_STAI AND beating or staying within -1.0 pp with >= +0.08 nats LL gain against BOTH posterior-predictive B1d_Laplace_STAI and posterior-predictive B1_NoBetaUpdate on BOTH horizons) AND G3 (5-seed C1b_QuakeZero beats 5-seed equal-protocol NeuralTPP_RECAST by >= +0.05 nats/event at p <= 0.01 on BOTH horizons with 0 dropped obs in 1,000-sim CSEP)."
+}

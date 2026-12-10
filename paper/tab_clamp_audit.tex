@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Physical parameter distribution and clamp-saturation audit across all 2,490 held-out QuakeZero posterior-mean predictions (5 seeds $\times$ 2 horizons $\times$ 249 sequences). Zero parameters exceed the 10\% boundary-saturation threshold.}
+\label{tab:clamp_audit}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Parameter & Median & 5th--95th Pct. & Sat. (\%) & Status \\
+\midrule
+$K_0$ (productivity) & 0.060 & [0.040, 0.098] & 0.00\% & Pass \\
+$\alpha$ (mag. efficiency) & 0.678 & [0.544, 0.913] & 0.00\% & Pass \\
+$p$ (Omori exponent) & 1.042 & [0.968, 1.135] & 0.00\% & Pass \\
+$c$ (Omori offset, d) & 0.015 & [0.009, 0.030] & 0.00\% & Pass \\
+$d_0$ (spatial scale, km$^2$) & 2.717 & [0.643, 8.231] & 0.00\% & Pass \\
+$\gamma_{\text{sp}}$ (spatial mag. scaling) & 0.983 & [0.527, 1.276] & 0.00\% & Pass \\
+$\rho$ (spatial tail exponent) & 0.615 & [0.471, 1.092] & 0.00\% & Pass \\
+$\mu_{\text{scale}}$ (bg. multiplier) & 0.358 & [0.180, 0.829] & 0.00\% & Pass \\
+$\eta_{\max}$ (STAI ceiling) & 0.126 & [0.028, 0.288] & 0.00\% & Pass \\
+$s_{\text{coda}}$ (coda decay, d$^{-1}$) & 28.856 & [8.294, 82.700] & 0.00\% & Pass \\
+$\gamma_{\text{STAI}}$ (STAI mag. slope) & 3.264 & [2.044, 4.123] & 0.00\% & Pass \\
+$\beta$ (GR exponent) & 2.084 & [1.460, 2.940] & 0.00\% & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}

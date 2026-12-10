@@ -1,0 +1,181 @@
+\begin{thebibliography}{22}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bountzis et~al.(2026)Bountzis, Petrillo, and Lippiello]{bountzis2026}
+Polyzois Bountzis, Giuseppe Petrillo, and Eugenio Lippiello.
+\newblock A likelihood-free framework for seismic forecasting models:
+  application to incomplete {ETAS} model via simulation-based inference.
+\newblock ESS Open Archive preprint, 2026.
+\newblock URL \url{https://doi.org/10.22541/essoar.177315051.18116847/v1}.
+
+\bibitem[Cranmer et~al.(2020)Cranmer, Brehmer, and Louppe]{cranmer2020}
+Kyle Cranmer, Johann Brehmer, and Gilles Louppe.
+\newblock The frontier of simulation-based inference.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 117\penalty0
+  (48):\penalty0 30055--30062, 2020.
+\newblock \doi{10.1073/pnas.1912789117}.
+
+\bibitem[Dascher-Cousineau et~al.(2023)Dascher-Cousineau, Shchur, Brodsky, and
+  G{\"u}nnemann]{dascher2023}
+Kelian Dascher-Cousineau, Oleksandr Shchur, Emily~E. Brodsky, and Stephan
+  G{\"u}nnemann.
+\newblock Using deep learning for flexible and scalable earthquake forecasting.
+\newblock \emph{Geophysical Research Letters}, 50\penalty0 (17):\penalty0
+  e2023GL103909, 2023.
+\newblock \doi{10.1029/2023GL103909}.
+
+\bibitem[Hainzl(2016)]{hainzl2016}
+Sebastian Hainzl.
+\newblock Rate-dependent incompleteness of earthquake catalogs.
+\newblock \emph{Seismological Research Letters}, 87\penalty0 (2A):\penalty0
+  337--344, 2016.
+\newblock \doi{10.1785/0220150211}.
+
+\bibitem[Hardebeck et~al.(2019)Hardebeck, Llenos, Michael, Page, and van~der
+  Elst]{hardebeck2019}
+Jeanne~L. Hardebeck, Andrea~L. Llenos, Andrew~J. Michael, Morgan~T. Page, and
+  Nicholas van~der Elst.
+\newblock Updated {California} aftershock parameters.
+\newblock \emph{Seismological Research Letters}, 90\penalty0 (1):\penalty0
+  262--270, 2019.
+\newblock \doi{10.1785/0220180240}.
+
+\bibitem[Kagan(2004)]{kagan2004}
+Yan~Y. Kagan.
+\newblock Short-term properties of earthquake catalogs and models of earthquake
+  source.
+\newblock \emph{Bulletin of the Seismological Society of America}, 94\penalty0
+  (4):\penalty0 1207--1228, 2004.
+\newblock \doi{10.1785/012003098}.
+
+\bibitem[Mizrahi et~al.(2021)Mizrahi, Nandan, and Wiemer]{mizrahi2021}
+Leila Mizrahi, Shyam Nandan, and Stefan Wiemer.
+\newblock Embracing data incompleteness for better earthquake forecasting.
+\newblock \emph{Journal of Geophysical Research: Solid Earth}, 126\penalty0
+  (12):\penalty0 e2021JB022379, 2021.
+\newblock \doi{10.1029/2021JB022379}.
+
+\bibitem[Ogata(1988)]{ogata1988}
+Yosihiko Ogata.
+\newblock Statistical models for earthquake occurrences and residual analysis
+  for point processes.
+\newblock \emph{Journal of the American Statistical Association}, 83\penalty0
+  (401):\penalty0 9--27, 1988.
+\newblock \doi{10.1080/01621459.1988.10478560}.
+
+\bibitem[Ogata(1998)]{ogata1998}
+Yosihiko Ogata.
+\newblock Space-time point-process models for earthquake occurrences.
+\newblock \emph{Annals of the Institute of Statistical Mathematics},
+  50\penalty0 (2):\penalty0 379--402, 1998.
+\newblock \doi{10.1023/A:1003403601725}.
+
+\bibitem[Omi et~al.(2013)Omi, Ogata, Hirata, and Aihara]{omi2013}
+Takahiro Omi, Yosihiko Ogata, Yoshito Hirata, and Kazuyuki Aihara.
+\newblock Forecasting large aftershocks within one day after the main shock.
+\newblock \emph{Scientific Reports}, 3\penalty0 (1):\penalty0 2218, 2013.
+\newblock \doi{10.1038/srep02218}.
+
+\bibitem[Omi et~al.(2014)Omi, Ogata, Hirata, and Aihara]{omi2014}
+Takahiro Omi, Yosihiko Ogata, Yoshito Hirata, and Kazuyuki Aihara.
+\newblock Estimating the {ETAS} model from an early aftershock sequence.
+\newblock \emph{Geophysical Research Letters}, 41\penalty0 (3):\penalty0
+  850--857, 2014.
+\newblock \doi{10.1002/2013GL058958}.
+
+\bibitem[Omi et~al.(2015)Omi, Ogata, Hirata, and Aihara]{omi2015}
+Takahiro Omi, Yosihiko Ogata, Yoshito Hirata, and Kazuyuki Aihara.
+\newblock Intermediate-term forecasting of aftershocks from an early aftershock
+  sequence: {Bayesian} and ensemble forecasting approaches.
+\newblock \emph{Journal of Geophysical Research: Solid Earth}, 120\penalty0
+  (4):\penalty0 2561--2578, 2015.
+\newblock \doi{10.1002/2014JB011456}.
+
+\bibitem[Omi et~al.(2019)Omi, Ogata, Shiomi, Enescu, Sawazaki, and
+  Aihara]{omi2019}
+Takahiro Omi, Yosihiko Ogata, Katsuhiko Shiomi, Bogdan Enescu, Kaoru Sawazaki,
+  and Kazuyuki Aihara.
+\newblock Implementation of a real-time system for automatic aftershock
+  forecasting in {Japan}.
+\newblock \emph{Seismological Research Letters}, 90\penalty0 (1):\penalty0
+  242--250, 2019.
+\newblock \doi{10.1785/0220180213}.
+
+\bibitem[Page et~al.(2016)Page, van~der Elst, Hardebeck, Felzer, and
+  Michael]{page2016}
+Morgan~T. Page, Nicholas van~der Elst, Jeanne Hardebeck, Karen Felzer, and
+  Andrew~J. Michael.
+\newblock Three ingredients for improved global aftershock forecasts: Tectonic
+  region, time-dependent catalog incompleteness, and intersequence variability.
+\newblock \emph{Bulletin of the Seismological Society of America}, 106\penalty0
+  (5):\penalty0 2290--2301, 2016.
+\newblock \doi{10.1785/0120160073}.
+
+\bibitem[Reasenberg and Jones(1989)]{reasenberg1989}
+Paul~A. Reasenberg and Lucile~M. Jones.
+\newblock Earthquake hazard after a mainshock in {California}.
+\newblock \emph{Science}, 243\penalty0 (4895):\penalty0 1173--1176, 1989.
+\newblock \doi{10.1126/science.243.4895.1173}.
+
+\bibitem[Savran et~al.(2020)Savran, Werner, Marzocchi, Rhoades, Jackson,
+  Milner, Field, and Michael]{savran2020}
+William~H. Savran, Maximilian~J. Werner, Warner Marzocchi, David~A. Rhoades,
+  David~D. Jackson, Kevin Milner, Edward Field, and Andrew Michael.
+\newblock Pseudoprospective evaluation of {UCERF3-ETAS} forecasts during the
+  2019 {Ridgecrest} sequence.
+\newblock \emph{Bulletin of the Seismological Society of America}, 110\penalty0
+  (4):\penalty0 1799--1817, 2020.
+\newblock \doi{10.1785/0120200026}.
+
+\bibitem[Savran et~al.(2022)Savran, Bayona, Iturrieta, Asim, Bao, Bayliss,
+  Herrmann, Schorlemmer, Maechling, and Werner]{savran2022}
+William~H. Savran, Jos{\'e}~A. Bayona, Pablo Iturrieta, Khawaja~M. Asim, Han
+  Bao, Kirsty Bayliss, Marcus Herrmann, Danijel Schorlemmer, Philip~J.
+  Maechling, and Maximilian~J. Werner.
+\newblock {pyCSEP}: A {Python} toolkit for earthquake forecast developers.
+\newblock \emph{Seismological Research Letters}, 93\penalty0 (5):\penalty0
+  2858--2870, 2022.
+\newblock \doi{10.1785/0220220033}.
+
+\bibitem[Shchur et~al.(2020)Shchur, Bilo{\v{s}}, and G{\"u}nnemann]{shchur2020}
+Oleksandr Shchur, Marin Bilo{\v{s}}, and Stephan G{\"u}nnemann.
+\newblock Intensity-free learning of temporal point processes.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2020.
+\newblock URL \url{https://openreview.net/forum?id=HygOjhEYDH}.
+
+\bibitem[Stockman et~al.(2023)Stockman, Lawson, and Werner]{stockman2023}
+Samuel Stockman, Daniel~J. Lawson, and Maximilian~J. Werner.
+\newblock Forecasting the 2016--2017 {Central Apennines} earthquake sequence
+  with a neural point process.
+\newblock \emph{Earth's Future}, 11\penalty0 (9):\penalty0 e2023EF003777, 2023.
+\newblock \doi{10.1029/2023EF003777}.
+
+\bibitem[Stockman et~al.(2024)Stockman, Lawson, and Werner]{stockman2024sbetas}
+Samuel Stockman, Daniel~J. Lawson, and Maximilian~J. Werner.
+\newblock {SB-ETAS}: using simulation based inference for scalable,
+  likelihood-free inference for the {ETAS} model of earthquake occurrences.
+\newblock \emph{Statistics and Computing}, 34\penalty0 (5):\penalty0 174, 2024.
+\newblock \doi{10.1007/s11222-024-10486-6}.
+
+\bibitem[Stockman et~al.(2026)Stockman, Lawson, and Werner]{stockman2024}
+Samuel Stockman, Daniel Lawson, and Maximilian Werner.
+\newblock {EarthquakeNPP}: A benchmark for earthquake forecasting with neural
+  point processes.
+\newblock \emph{Transactions on Machine Learning Research}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2410.08226}.
+\newblock arXiv:2410.08226.
+
+\bibitem[Zechar et~al.(2010)Zechar, Gerstenberger, and Rhoades]{zechar2010}
+J.~Douglas Zechar, Matthew~C. Gerstenberger, and David~A. Rhoades.
+\newblock Likelihood-based tests for evaluating space-rate-magnitude earthquake
+  forecasts.
+\newblock \emph{Bulletin of the Seismological Society of America}, 100\penalty0
+  (3):\penalty0 1184--1195, 2010.
+\newblock \doi{10.1785/0120090192}.
+
+\end{thebibliography}

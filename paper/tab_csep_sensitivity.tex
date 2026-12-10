@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{POST-HOC CSEP grid-resolution, joint space--magnitude likelihood ($L_{\text{sm}}$), large-cascade ($N_{\text{obs}} \ge 50$), and explosive branching-tail ($\text{BR}_{365\text{d}} \ge 2$) sensitivity check across all 249 sequences. Unlike Table~\ref{tab:csep_1000} (which preserves the frozen primary QuakeZero 1,000-simulation run at 92.17\% / 92.87\% Mean and 79.1\% / 78.3\% All-4 for gate-ledger integrity), all rows here use fresh paired 1,000-simulation ensembles evaluated identically on $12 \times 12$ [25\,km] and $30 \times 30$ [10\,km] grids (QuakeZero paired run: 92.17\% / 93.27\% Mean; 78.7\% / 79.9\% All-4).}
+\label{tab:csep_sensitivity}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Short Horizon: 6 h -- 72 h}} & \multicolumn{5}{c}{\textbf{Medium Horizon: 24 h -- 7 d}} \\
+\cmidrule(lr){2-6} \cmidrule(lr){7-11}
+Model & All-4 (12) & All-4$_{\text{sm}}$ & All-4 (30) & Big ($\ge 50$) & $\text{BR}\ge 2$ & All-4 (12) & All-4$_{\text{sm}}$ & All-4 (30) & Big ($\ge 50$) & $\text{BR}\ge 2$ \\
+\midrule
+Global Marginalized (Post-Pred) & 71.9 & 71.9 & 71.1 & 1.75$\times$ & 0.7\% & 71.1 & 71.1 & 70.3 & 2.65$\times$ & 0.7\% \\
+Online EB 8-param Laplace & 59.4 & 59.4 & 58.6 & 6.29$\times$ & 11.3\% & 74.3 & 74.7 & 75.1 & 5.65$\times$ & 14.1\% \\
+Online EB 11-param (POST-HOC Conv.) & 70.3 & 70.3 & 69.5 & 5.16$\times$ & 14.5\% & 64.3 & 64.3 & 63.9 & 5.14$\times$ & 6.9\% \\
+Online EB 11-param (POST-HOC SD cap $\le 0.66$, QZ ceil.) & 68.3 & 68.3 & 67.5 & 5.21$\times$ & 13.2\% & 67.1 & 67.1 & 64.3 & 5.14$\times$ & 6.3\% \\
+Online EB 11-param (POST-HOC MAP, $\sigma = 0$) & 45.4 & 45.4 & 42.2 & 5.42$\times$ & 3.2\% & 52.6 & 52.6 & 48.2 & 5.33$\times$ & 1.2\% \\
+Online EB 11-param (POST-HOC MAP + QZ $\sigma$) & 59.4 & 59.4 & 56.6 & 5.25$\times$ & 5.7\% & 58.2 & 58.2 & 53.4 & 5.07$\times$ & 3.1\% \\
+Online EB 11-param (POST-HOC Subcrit.) & 77.5 & 76.7 & 75.9 & 0.52$\times$ & 0.0\% & 79.9 & 79.9 & 75.9 & 0.71$\times$ & 0.0\% \\
+Neural TPP (Branching, POST-HOC 5-Mix) & 75.5 & 75.1 & 72.7 & 0.68$\times$ & --- & 76.7 & 76.3 & 67.1 & 0.61$\times$ & --- \\
+\textbf{QuakeZero (5-Seed Mixture)} & 78.7 & 78.7 & 77.1 & 0.90$\times$ & 0.3\% & 79.9 & 79.1 & 74.7 & 0.91$\times$ & 0.1\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

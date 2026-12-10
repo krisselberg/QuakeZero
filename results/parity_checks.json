@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "host_platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+    "cpu_processor": "x86_64",
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "n_gpus": 4,
+    "torch_version": "2.4.1+cu124",
+    "numpy_version": "2.1.1",
+    "quakezero_params": 25488,
+    "neural_tpp_params": 26737
+  },
+  "socal_seed101_parity": {
+    "H1_6h_72h": {
+      "n_seqs": 15,
+      "new_pooled_ll": -1.865116,
+      "upstream_pooled_ll": -1.865116,
+      "abs_pooled_diff": 0.0,
+      "max_per_seq_diff": 0.0
+    },
+    "H2_24h_7d": {
+      "n_seqs": 15,
+      "new_pooled_ll": -2.375702,
+      "upstream_pooled_ll": -2.375702,
+      "abs_pooled_diff": 0.0,
+      "max_per_seq_diff": 0.0
+    }
+  }
+}

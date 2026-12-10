@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Eight-region leave-one-region-out (LORO) joint log-likelihood per target event (nats/event; higher is better) across 249 independent mainshock sequences. $\Delta\text{LL}_{\text{QZ}}$ reports the paired difference (QuakeZero minus row model) with one-sided sequence-cluster bootstrap $p_{\text{boot}}$ ($B=2{,}000$, floor $1/2001$) and exact one-sided 8-region sign-flip permutation $p_{\text{flip}}$ ($2^8=256$ flips, floor $1/256=0.0039$). QuakeZero and both Neural TPP models report means $\pm$ sample SD across 5 independent training seeds; QuakeZero + Anisotropic Tip reports 3 seeds.}
+\label{tab:main_results}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Short Horizon: 6 h -- 72 h ($N=15,410$)}} & \multicolumn{3}{c}{\textbf{Medium Horizon: 24 h -- 7 d ($N=16,735$)}} & \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & Pooled LL & $\Delta\text{LL}_{\text{QZ}}$ ($p_{\text{boot}}$ / $p_{\text{flip}}$) & $\Lambda/N$ & Pooled LL & $\Delta\text{LL}_{\text{QZ}}$ ($p_{\text{boot}}$ / $p_{\text{flip}}$) & $\Lambda/N$ & Reg. Wins \\
+\midrule
+Global MLE (ETAS, no STAI) & -3.7882 & +0.2358 (0.0005 / 0.0039) & 1.016 & -4.4451 & +0.2684 (0.0005 / 0.0039) & 1.106 & 8/8, 8/8 \\
+Global MLE (ETAS+STAI) & -3.7876 & +0.2352 (0.0005 / 0.0039) & 1.017 & -4.4454 & +0.2686 (0.0005 / 0.0039) & 1.104 & 8/8, 8/8 \\
+Global Marginalized Prior & -3.6501 & +0.0978 (0.0005 / 0.0039) & 1.053 & -4.2842 & +0.1075 (0.0005 / 0.0078) & 1.137 & 8/8, 7/8 \\
+Online EB 2-param (no STAI) & -3.8256 & +0.2733 (0.0005 / 0.0039) & 1.275 & -4.4641 & +0.2874 (0.0005 / 0.0039) & 1.338 & 8/8, 8/8 \\
+Online EB 2-param (STAI) & -3.8256 & +0.2732 (0.0005 / 0.0039) & 1.281 & -4.4635 & +0.2868 (0.0005 / 0.0039) & 1.336 & 8/8, 8/8 \\
+Online EB 8-param MAP & -3.7470 & +0.1946 (0.0005 / 0.0039) & 1.323 & -4.2878 & +0.1110 (0.0005 / 0.0039) & 1.295 & 8/8, 8/8 \\
+Online EB 8-param Laplace & -3.6836 & +0.1312 (0.0005 / 0.0039) & 1.349 & -4.2494 & +0.0727 (0.0055 / 0.0078) & 1.361 & 8/8, 7/8 \\
+Online EB 7-param MAP (fixed $\beta$) & -3.7091 & +0.1567 (0.0005 / 0.0039) & 1.353 & -4.2725 & +0.0958 (0.0005 / 0.0039) & 1.338 & 8/8, 8/8 \\
+Online EB 7-param Laplace (fixed $\beta$) & -3.6474 & +0.0950 (0.0005 / 0.0039) & 1.346 & -4.2344 & +0.0577 (0.0050 / 0.0078) & 1.343 & 8/8, 7/8 \\
+Online EB 11-param Laplace (Emp. Prior, POST-HOC) & -3.5846 & +0.0322 (0.0395 / 0.0898) & 1.297 & -4.1979 & +0.0211 (0.1319 / 0.1055) & 1.337 & 7/8, 5/8 \\
+Neural TPP (3-anchor spatial, 5-seed) & -4.5423 $\pm$ 0.0104 & +0.9899 (0.0005 / 0.0039) & 0.916 & -5.2653 $\pm$ 0.0091 & +1.0885 (0.0005 / 0.0039) & 0.903 & 8/8, 8/8 \\
+Neural TPP (Branching Lomax, POST-HOC, 5-seed) & -3.5519 $\pm$ 0.0070 & -0.0005 (0.5212 / 0.8633) & 0.911 & -4.1840 $\pm$ 0.0066 & +0.0073 (0.2844 / 0.5430) & 0.892 & 2/8, 5/8 \\
+Permuted-Context Null (5-seed) & -3.6930 & +0.1407 (0.0005 / 0.0078) & 0.807 & -4.2873 & +0.1106 (0.0005 / 0.0078) & 0.807 & 7/8, 7/8 \\
+QuakeZero + Anisotropic Tip (3-seed ablation) & -3.5562 $\pm$ 0.0036 & +0.0038 (0.3528 / 0.5469) & 0.919 & -4.1763 $\pm$ 0.0025 & -0.0005 (0.5292 / 0.5625) & 0.922 & 4/8, 4/8 \\
+\textbf{QuakeZero (5-seed mean)} & \textbf{-3.5523 $\pm$ 0.0038} & --- & 0.924 & \textbf{-4.1768 $\pm$ 0.0048} & --- & 0.926 & --- \\
+\midrule
+Regional Oracle MLE (in-region 5-fold) & -3.6210 & +0.0686 (0.0005 / 0.0352) & 1.016 & -4.2439 & +0.0672 (0.0010 / 0.0430) & 1.105 & 7/8, 6/8 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

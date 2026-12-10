@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering
+\caption{Operational early-hour forecast trajectory (pooled LL in nats/event for the next 72 h window $[t_{\text{ctx}}, t_{\text{ctx}}+3\,\text{d}]$) across all 8 regions and 249 sequences. Bottom blocks give paired differences with 95\% sequence-cluster bootstrap CIs, one-sided bootstrap $p_{\text{boot}}$, exact 8-region sign-flip $p_{\text{flip}}$, and Holm-adjusted $p_{\text{Holm}}$ across six issue times. Against converged \texttt{EB11\_emp}, QuakeZero yields $p_{\text{boot}} = 0.025\text{--}0.027$ at 1--6\,h, but 95\% CIs touch zero at 3--6\,h, $p_{\text{flip}} = 0.059\text{--}0.074$, and no cutoff survives six-cutoff Holm correction ($p_{\text{Holm}} \ge 0.1499$). Against the POST-HOC branching-kernel Neural TPP, QuakeZero trails at 1\,h ($-0.0461$, 95\% CI excludes zero, 1/8 regions positive) and ties from 3\,h to 72\,h.}
+\label{tab:op_curve}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Model & $t_{\text{ctx}} = 1\,$h & $3\,$h & $6\,$h & $12\,$h & $24\,$h & $72\,$h \\
+\midrule
+Global MLE (ETAS+STAI) & -3.5958 & -3.7175 & -3.8372 & -3.9921 & -4.0367 & -4.8641 \\
+Global Marginalized Prior & -3.4557 & -3.5784 & -3.6974 & -3.8483 & -3.8807 & -4.7063 \\
+Online EB 8-param Laplace & -3.5323 & -3.6407 & -3.7447 & -3.8456 & -3.8432 & -4.6097 \\
+Online EB 7-param Laplace (fixed $\beta$) & -3.4780 & -3.5946 & -3.6919 & -3.7950 & -3.8178 & -4.6022 \\
+Online EB 11-param Laplace (POST-HOC conv.) & -3.4028 & -3.5172 & -3.6334 & -3.7729 & -3.7853 & -4.5813 \\
+Neural TPP (3-anchor spatial, 5-seed) & -4.2379 & -4.4339 & -4.5954 & -4.7945 & -4.8768 & -5.6432 \\
+Neural TPP (Branching Lomax, POST-HOC, 5-seed) & -3.3331 & -3.4725 & -3.5971 & -3.7516 & -3.7816 & -4.5864 \\
+\textbf{QuakeZero (5-seed mean)} & \textbf{-3.3792} & \textbf{-3.4864} & \textbf{-3.5982} & \textbf{-3.7509} & \textbf{-3.7841} & \textbf{-4.5757} \\
+\midrule
+$\Delta\text{LL}$ (QZ $-$ EB11 conv.) & +0.0236 & +0.0308 & +0.0353 & +0.0220 & +0.0012 & +0.0056 \\
+95\% CI (QZ $-$ EB11 conv.) & [+0.0002, +0.0511] & [-0.0002, +0.0664] & [-0.0002, +0.0729] & [-0.0216, +0.0644] & [-0.0450, +0.0542] & [-0.0447, +0.0595] \\
+$p_{\text{boot}}$ / $p_{\text{flip}}$ / $p_{\text{Holm}}$ (vs.\ EB11) & 0.0250 / 0.0703 / 0.1499 & 0.0260 / 0.0586 / 0.1499 & 0.0270 / 0.0742 / 0.1499 & 0.1539 / 0.2383 / 0.4618 & 0.4478 / 0.3672 / 0.7536 & 0.3768 / 0.3867 / 0.7536 \\
+\midrule
+$\Delta\text{LL}$ (QZ $-$ Branch.\ TPP) & -0.0461 & -0.0138 & -0.0010 & +0.0007 & -0.0024 & +0.0106 \\
+95\% CI (QZ $-$ Branch.\ TPP) & [-0.0680, -0.0241] & [-0.0349, +0.0048] & [-0.0233, +0.0168] & [-0.0233, +0.0206] & [-0.0404, +0.0270] & [-0.0380, +0.0569] \\
+$p_{\text{boot}}$ / $p_{\text{flip}}$ (QZ $>$ Branch.\ TPP) & 1.0000 / 0.9961 & 0.9135 / 0.9570 & 0.5447 / 0.8711 & 0.4943 / 0.8047 & 0.5292 / 0.7305 & 0.3038 / 0.4570 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

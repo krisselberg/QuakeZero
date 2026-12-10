@@ -1,0 +1,31 @@
+\begin{table}[ht]
+\centering
+\caption{Internally frozen, self-timestamped evaluation criteria (\nolinkurl{results/evaluation_criteria.json}, not externally registered; gates G0--G3) separated from POST-HOC integrity and exploratory checks (\nolinkurl{results/benchmark_summary.json} and \nolinkurl{results/parity_checks.json}).}
+\label{tab:app_gates}
+\resizebox{\textwidth}{!}{%
+\footnotesize
+\begin{tabular}{lll}
+\toprule
+Verification Check & Criterion (Ledger / Post-Hoc) & Verified Outcome \\
+\midrule
+\multicolumn{3}{l}{\textit{Internally frozen evaluation criteria (G0--G3 in \texttt{results/evaluation\_criteria.json})}} \\
+Compensator quadrature parity (G0) & Max relative error $< 10^{-4}$ & $6.05 \times 10^{-6}$ (Pass) \\
+2D spatial kernel integral ($\mathbb{R}^2$, G0) & Max absolute error $< 10^{-4}$ & $1.12 \times 10^{-5}$ (Pass) \\
+Spatio-temporal sequence overlaps (G0) & 0 overlaps (30\,d / 200\,km) & 0/30,876 pairs (Pass) \\
+Clamp-hijacking audit (2,490 vecs, G0) & 0 params $> 10\%$ saturated & 0/12 params; max 0.00\% (Pass) \\
+Permuted-context null control (G0) & $\Delta\text{LL} > 0$, $p \le 0.005$ (H1, H2) & +0.1407, +0.1106; $p = 0.0005$ (Pass) \\
+Criterion LORO baselines (G1, 4 arms) & $\Delta\text{LL} \ge 0.05$, $p \le 0.01$, $\ge 7/8$ regs, LSO $\ge 0.04$ & All 4 baselines passed on H1 \& H2 (Pass) \\
+Fixed-sim 1,000-sim zero-drop CSEP (G2) & 0 dropped obs; beat Global \& EB & 0 dropped; H1 92.17\% (Pass) / H2 92.87\% ($-0.10$\,pp vs. 8-param EB, LL $+0.0727 < 0.08$; \textbf{FAIL}) \\
+Criterion 3-anchor Neural TPP (G3) & $\Delta\text{LL} \ge 0.05$, $p \le 0.01$, 0 dropped & +0.9899, +1.0885; $p = 0.0005$ (Pass) \\
+\textbf{Internally frozen overall decision rule} & All 4 gates (G0--G3) pass & \textbf{KILL} (G0, G1, G3 Pass; G2 \textbf{FAIL} on H2) \\
+\midrule
+\multicolumn{3}{l}{\textit{POST-HOC integrity and exploratory checks (not in \texttt{results/evaluation\_criteria.json})}} \\
+POST-HOC NumPy vs. PyTorch pole parity & Post-hoc check ($< 10^{-12}$ rel. err.) & $9.82 \times 10^{-15}$ (Pass) \\
+POST-HOC standalone parity (SoCal s101) & Post-hoc parity vs. prior run & 0.000000 abs diff on H1 \& H2 (Pass) \\
+POST-HOC target denominator parity & Post-hoc matched $N_{\text{tgt}}$ across arms & 15,410 (H1), 16,735 (H2) (Pass) \\
+POST-HOC converged 11-param EB (\texttt{EB11\_emp}) & Post-hoc exploratory check & H1 +0.0322 ($p_{\text{boot}}=0.0395$, $p_{\text{flip}}=0.0898$); H2 +0.0211 ($p_{\text{boot}}=0.1319$, $p_{\text{flip}}=0.1055$) \\
+POST-HOC Branching Neural TPP (5-seed) & Post-hoc exploratory check & LL tie: H1 -0.0005 ($p=0.5212$), H2 +0.0073 ($p=0.2844$); QZ $-$ Branch. All-4 CSEP +3.2/+3.2\,pp \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

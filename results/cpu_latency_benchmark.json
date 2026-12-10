@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "label": "POST-HOC",
+    "host_machine": "x86_64",
+    "host_platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu_model": "AMD Ryzen Threadripper PRO 3975WX 32-Cores",
+    "cpu_model_source": "Recorded from host metadata; original benchmark script captured platform.machine()/platform.platform() only",
+    "cpu_threads": 1,
+    "n_repeats": 5,
+    "torch_version": "2.4.1+cu124",
+    "timing_notes": "QuakeZero and BranchingSpatialNeuralTPP timed with untrained weights (th_def, mu_z=0, sd_z=1; identical dense arithmetic); Neural TPP timing covers conditioning (causal event tensors + GRU + decode heads) only, excluding forecast rollout."
+  },
+  "quakezero_e2e": {
+    "SoCal_6h": {
+      "n_ctx_events": 138,
+      "feature_and_scoregrad_ms": {
+        "median": 10.1333,
+        "p95": 10.2502
+      },
+      "mlp_only_ms": {
+        "median": 0.5468,
+        "p95": 0.5568
+      },
+      "end_to_end_ms": {
+        "median": 10.6853,
+        "p95": 10.8045,
+        "p99": 10.8618
+      }
+    },
+    "SoCal_24h": {
+      "n_ctx_events": 283,
+      "feature_and_scoregrad_ms": {
+        "median": 15.3585,
+        "p95": 15.5104
+      },
+      "mlp_only_ms": {
+        "median": 0.5622,
+        "p95": 0.571
+      },
+      "end_to_end_ms": {
+        "median": 15.9157,
+        "p95": 16.0735,
+        "p99": 16.5127
+      }
+    },
+    "Kaikoura_24h": {
+      "n_ctx_events": 692,
+      "feature_and_scoregrad_ms": {
+        "median": 39.1065,
+        "p95": 58.0967
+      },
+      "mlp_only_ms": {
+        "median": 0.5805,
+        "p95": 0.5915
+      },
+      "end_to_end_ms": {
+        "median": 39.684,
+        "p95": 58.6661,
+        "p99": 79.7961
+      }
+    }
+  },
+  "branching_ntpp_e2e": {
+    "SoCal_6h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 157,
+      "median_ms": 4.835,
+      "p95_ms": 4.861
+    },
+    "SoCal_24h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 302,
+      "median_ms": 8.039,
+      "p95_ms": 8.076
+    },
+    "Kaikoura_24h": {
+      "seq_id": "NZ_GeoNet_18_20161113_M7.8",
+      "n_ctx": 699,
+      "median_ms": 17.998,
+      "p95_ms": 18.271
+    }
+  },
+  "eb11_conv_200iter": {
+    "SoCal_6h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 138,
+      "median_ms": 622.87,
+      "mean_ms": 627.07,
+      "min_ms": 621.7,
+      "max_ms": 639.17,
+      "n_closure_evals": 54,
+      "grad_norm": 2.0230798579467532e-05,
+      "delta_bound_hit": false,
+      "hess_floor_hit": false
+    },
+    "SoCal_24h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 283,
+      "median_ms": 766.28,
+      "mean_ms": 766.89,
+      "min_ms": 762.21,
+      "max_ms": 775.54,
+      "n_closure_evals": 35,
+      "grad_norm": 3.676312602526913e-05,
+      "delta_bound_hit": false,
+      "hess_floor_hit": false
+    },
+    "Kaikoura_24h": {
+      "seq_id": "NZ_GeoNet_18_20161113_M7.8",
+      "n_ctx": 692,
+      "median_ms": 4439.81,
+      "mean_ms": 4327.19,
+      "min_ms": 3947.91,
+      "max_ms": 4707.05,
+      "n_closure_evals": 85,
+      "grad_norm": 1.8101027376752026,
+      "delta_bound_hit": true,
+      "hess_floor_hit": true
+    }
+  },
+  "eb11_legacy_24iter": {
+    "SoCal_6h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 138,
+      "median_ms": 377.6,
+      "mean_ms": 377.95,
+      "min_ms": 376.5,
+      "max_ms": 379.36,
+      "n_closure_evals": 25,
+      "grad_norm": 0.051966473424814585,
+      "delta_bound_hit": false,
+      "hess_floor_hit": false
+    },
+    "SoCal_24h": {
+      "seq_id": "SoCal_02_19920423_M6.1",
+      "n_ctx": 283,
+      "median_ms": 639.95,
+      "mean_ms": 638.83,
+      "min_ms": 632.08,
+      "max_ms": 642.98,
+      "n_closure_evals": 25,
+      "grad_norm": 0.13038786326627524,
+      "delta_bound_hit": false,
+      "hess_floor_hit": false
+    },
+    "Kaikoura_24h": {
+      "seq_id": "NZ_GeoNet_18_20161113_M7.8",
+      "n_ctx": 692,
+      "median_ms": 1734.87,
+      "mean_ms": 1756.87,
+      "min_ms": 1723.76,
+      "max_ms": 1828.45,
+      "n_closure_evals": 25,
+      "grad_norm": 319.808907198173,
+      "delta_bound_hit": true,
+      "hess_floor_hit": true
+    }
+  },
+  "same_host_ratios": {
+    "SoCal_6h": {
+      "eb11_conv200_over_qz": 58.29,
+      "eb11_legacy24_over_qz": 35.34,
+      "eb11_conv200_over_legacy24": 1.65,
+      "qz_over_branching_ntpp": 2.21
+    },
+    "SoCal_24h": {
+      "eb11_conv200_over_qz": 48.15,
+      "eb11_legacy24_over_qz": 40.21,
+      "eb11_conv200_over_legacy24": 1.2,
+      "qz_over_branching_ntpp": 1.98
+    },
+    "Kaikoura_24h": {
+      "eb11_conv200_over_qz": 111.88,
+      "eb11_legacy24_over_qz": 43.72,
+      "eb11_conv200_over_legacy24": 2.56,
+      "qz_over_branching_ntpp": 2.2
+    }
+  }
+}

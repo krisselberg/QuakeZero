@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quakezero"
+version = "1.0.0"
+description = "Amortized Bayesian posterior inference for global out-of-region aftershock forecasting with closed-form ETAS+STAI physics."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Kristoffer Selberg", email = "kselberg@alumni.princeton.edu"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "torch>=2.1",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+include = ["quakezero*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

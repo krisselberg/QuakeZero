@@ -1,0 +1,30 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# OS files
+.DS_Store
+._*
+
+# LaTeX build intermediates
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.toc
+
+# Temporary checkpoints & logs
+results/ckpt_*
+results/*_fold_*.json
+results/*.log
+*.pt
+*.ckpt
+*.safetensors

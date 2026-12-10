@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{1,000-simulation posterior-predictive zero-drop CSEP catalog evaluations on the $12 \times 12$ (25\,km) grid across all 249 sequences ($0$ observed events dropped across every model and horizon; spatial Poisson likelihood test $L_{\text{sp}}$). We report mean sub-test pass rate (\textbf{Mean}, average of $N,S,M,L_{\text{sp}}$ in \%), share of sequences passing all four tests simultaneously (\textbf{All-4}, \%), summed count ratio ($\sum\hat{N}/\sum N$), median per-sequence ratio on active sequences ($N_{\text{obs}} \ge 5$; \textbf{Med}), and mean fraction of supercritical draws ($\text{BR}_{365\text{d}} \ge 1$; \textbf{Sup.}, \%).}
+\label{tab:csep_1000}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Short Horizon: 6 h -- 72 h}} & \multicolumn{5}{c}{\textbf{Medium Horizon: 24 h -- 7 d}} \\
+\cmidrule(lr){2-6} \cmidrule(lr){7-11}
+Model & \textbf{Mean} & \textbf{All-4} & Sum & Med & Sup. & \textbf{Mean} & \textbf{All-4} & Sum & Med & Sup. \\
+\midrule
+Global MLE (Point) & 87.65 & 61.8 & 1.08$\times$ & 2.04$\times$ & 100.0\% & 87.85 & 59.8 & 1.76$\times$ & 3.06$\times$ & 100.0\% \\
+Global Marginalized (Post-Pred) & 92.17 & 73.1 & 3.36$\times$ & 7.10$\times$ & 94.8\% & 91.77 & 71.1 & 5.01$\times$ & 13.98$\times$ & 94.7\% \\
+Online EB 8-param (MAP) & 83.23 & 45.4 & 6.84$\times$ & 5.26$\times$ & 89.2\% & 86.45 & 56.6 & 5.60$\times$ & 4.11$\times$ & 53.4\% \\
+Online EB 8-param (Laplace Post-Pred) & 88.05 & 61.0 & 8.47$\times$ & 12.56$\times$ & 78.2\% & 92.97 & 75.1 & 8.21$\times$ & 16.32$\times$ & 61.6\% \\
+Online EB 7-param (Fix-$\beta$ Laplace) & 87.05 & 58.2 & 7.87$\times$ & 10.77$\times$ & 76.4\% & 89.96 & 64.7 & 7.62$\times$ & 13.72$\times$ & 63.9\% \\
+Online EB 11-param (POST-HOC Conv.) & 91.47 & 70.3 & 8.50$\times$ & 17.41$\times$ & 75.9\% & 90.36 & 64.3 & 7.46$\times$ & 13.00$\times$ & 74.8\% \\
+Online EB 11-param (POST-HOC SD cap $\le 0.66$, QZ ceil.) & 90.46 & 68.3 & 8.51$\times$ & 16.38$\times$ & 76.1\% & 90.36 & 67.1 & 7.41$\times$ & 12.46$\times$ & 75.3\% \\
+Online EB 11-param (POST-HOC MAP, $\sigma = 0$) & 81.73 & 45.4 & 7.37$\times$ & 4.98$\times$ & 81.9\% & 84.74 & 52.6 & 6.24$\times$ & 4.65$\times$ & 79.5\% \\
+Online EB 11-param (POST-HOC MAP + QZ $\sigma$) & 86.45 & 59.4 & 7.98$\times$ & 10.65$\times$ & 79.3\% & 87.75 & 58.2 & 7.19$\times$ & 11.61$\times$ & 75.1\% \\
+Online EB 11-param (POST-HOC Subcrit.) & 92.07 & 77.5 & 0.65$\times$ & 1.12$\times$ & 0.0\% & 93.37 & 79.9 & 0.84$\times$ & 1.34$\times$ & 0.0\% \\
+Neural TPP (3-anchor, Autoreg.) & 89.16 & 71.5 & 0.78$\times$ & 1.14$\times$ & --- & 88.05 & 70.3 & 0.67$\times$ & 0.93$\times$ & --- \\
+Neural TPP (Branching, POST-HOC 5-Mix) & 91.57 & 75.5 & 0.80$\times$ & 1.04$\times$ & --- & 91.47 & 76.7 & 0.70$\times$ & 0.95$\times$ & --- \\
+QuakeZero + Anisotropic Tip (3-seed abl.) & 91.16 & 76.7 & 1.06$\times$ & 1.18$\times$ & 41.1\% & 92.87 & 78.3 & 1.02$\times$ & 1.21$\times$ & 23.6\% \\
+QuakeZero (Seed 101 Post-Pred) & 91.87 & 77.9 & 1.06$\times$ & 1.20$\times$ & 41.7\% & 92.97 & 78.3 & 1.05$\times$ & 1.22$\times$ & 24.0\% \\
+\textbf{QuakeZero (5-Seed Mixture)} & \textbf{92.17} & \textbf{79.1} & 1.11$\times$ & 1.35$\times$ & 41.9\% & \textbf{92.87} & \textbf{78.3} & 1.07$\times$ & 1.29$\times$ & 23.3\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

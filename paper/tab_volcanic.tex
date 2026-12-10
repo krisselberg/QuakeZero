@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Cross-phenomenon boundary stress test on 22 volcanic unrest swarms (Hawaii, Italy, New Zealand; zero volcanic training sequences). Component log-likelihoods (Total, Time, Space, Magnitude in nats/event) show that tectonic-trained QuakeZero trails global priors and converged 11-parameter EB on 6--72 h total LL and trails local EB on 24 h--7 d spatial log-likelihood. All marginalized rows use the uniform posterior-weighted component expectation $\mathbb{E}_w[\ell_{\text{comp}}]$ (differing slightly from Total LL by the Jensen/KL term $\approx 0.005\text{--}0.017$ nats/event).}
+\label{tab:volcanic}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Short Horizon: 6 h -- 72 h ($N=1,836$)}} & \multicolumn{4}{c}{\textbf{Medium Horizon: 24 h -- 7 d ($N=3,044$)}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+Model & Total & Time & Space & Mag & Total & Time & Space & Mag \\
+\midrule
+Global MLE (ETAS+STAI) & -0.182 & +4.281 & -4.475 & +0.012 & -0.045 & +4.353 & -4.360 & -0.038 \\
+Global Marginalized Prior & +0.103 & +4.279 & -4.193 & +0.030 & +0.242 & +4.354 & -4.079 & -0.024 \\
+Online EB 8-param Laplace & -0.247 & +3.979 & -4.265 & +0.050 & +0.549 & +4.357 & -3.792 & -0.008 \\
+Online EB 7-param Laplace (fixed $\beta$) & -0.301 & +3.990 & -4.294 & +0.012 & +0.529 & +4.349 & -3.777 & -0.037 \\
+Online EB 11-param Laplace (POST-HOC conv.) & -0.079 & +3.773 & -3.850 & +0.014 & +0.536 & +4.349 & -3.797 & -0.007 \\
+QuakeZero (Tectonic-Only Out-of-Domain) & -0.252 & +4.276 & -4.596 & +0.076 & +0.328 & +4.364 & -4.035 & +0.003 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Strictly fresh three-region subset (Japan, Chile, Turkey/Aegean; 132 sequences; $N_{\text{H1}}=3,278$, $N_{\text{H2}}=3,793$) held completely unseen during initial five-region architecture design. Values report $\Delta\text{LL}_{\text{QZ}}$ (nats/event, 5-seed QuakeZero minus baseline) with one-sided sequence-cluster bootstrap $p$-values.}
+\label{tab:fresh3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Short Horizon: 6 h -- 72 h}} & \multicolumn{4}{c}{\textbf{Medium Horizon: 24 h -- 7 d}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+Comparator & Pooled ($p$) & Japan & Chile & Turkey & Pooled ($p$) & Japan & Chile & Turkey \\
+\midrule
+Global MLE (ETAS+STAI) & +0.4196 (0.0005) & +0.9586 & +0.5086 & +0.1565 & +0.4948 (0.0005) & +1.0005 & +0.5174 & +0.1886 \\
+Global Marginalized Prior & +0.2245 (0.0005) & +0.4921 & +0.3283 & +0.0767 & +0.2756 (0.0005) & +0.5345 & +0.3209 & +0.1068 \\
+Online EB 8-param Laplace & +0.1510 (0.0005) & +0.2467 & +0.2509 & +0.0803 & +0.0463 (0.1064) & -0.0193 & +0.0529 & +0.0827 \\
+Online EB 7-param Laplace (fixed $\beta$) & +0.1634 (0.0005) & +0.2480 & +0.3307 & +0.0783 & +0.0591 (0.0200) & -0.0132 & +0.1756 & +0.0599 \\
+Online EB 11-param Laplace (POST-HOC conv.) & +0.0040 (0.4208) & -0.0863 & +0.0209 & +0.0389 & +0.0105 (0.3173) & -0.0619 & -0.0144 & +0.0622 \\
+Neural TPP (3-anchor spatial, 5-seed) & +0.5881 (0.0005) & +0.5812 & +0.3834 & +0.6498 & +0.7418 (0.0005) & +0.8249 & +0.4416 & +0.8003 \\
+Neural TPP (Branching Lomax, POST-HOC, 5-seed) & -0.0407 (0.9220) & -0.0210 & -0.0472 & -0.0475 & -0.0058 (0.5812) & -0.0487 & +0.0063 & +0.0152 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

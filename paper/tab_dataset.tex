@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Global eight-region benchmark compiled from four international FDSN earthquake agencies with zero cross-sequence forecast overlap ($\Delta t > 30\,$d or $\Delta r > 200\,$km). Regions marked $^{\dagger}$ (Fresh-3) were held completely untouched during initial five-region architecture development (Dev-5). Target counts denote events at or above $M_c$ within 150\,km of the mainshock epicenter.}
+\label{tab:dataset}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrrr}
+\toprule
+Region & Agency & Tectonic Setting & Cohort & $M_c$ & Seqs & $N_{\text{H1}}$ (6--72 h) & $N_{\text{H2}}$ (24 h--7 d) \\
+\midrule
+Alaska & USGS ComCat & Subduction & Dev-5 & 3.0 & 29 & 1,276 & 1,150 \\
+Chile$^{\dagger}$ & EMSC / CSN & Subduction & Fresh-3 & 3.5 & 38 & 543 & 698 \\
+Italy & INGV & Extensional & Dev-5 & 2.5 & 19 & 1,181 & 1,930 \\
+Japan$^{\dagger}$ & USGS ComCat & Subduction & Fresh-3 & 4.5 & 40 & 837 & 1,148 \\
+New Zealand & GeoNet & Transpressional & Dev-5 & 3.0 & 31 & 3,387 & 3,275 \\
+Northern California & USGS ComCat & Strike-slip / Triple Jct. & Dev-5 & 2.5 & 23 & 904 & 641 \\
+Southern California & USGS ComCat & Strike-slip & Dev-5 & 2.5 & 15 & 5,384 & 5,946 \\
+Turkey / Aegean$^{\dagger}$ & EMSC / KOERI--AFAD & Strike-slip / Extensional & Fresh-3 & 3.0 & 54 & 1,898 & 1,947 \\
+\midrule
+\textbf{Total (8 Regions)} & \textbf{4 Agencies} & \textbf{Global Disjoint} & 5 Dev / 3 Fresh & --- & \textbf{249} & \textbf{15,410} & \textbf{16,735} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
